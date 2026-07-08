@@ -81,13 +81,13 @@ const WhyDubai = () => {
 
         {/* heading */}
         <div className="flex items-center justify-center gap-4">
-          <span className="h-px w-10 bg-[#F7D76A]/70 sm:w-16"></span>
+          <span className="hidden h-px w-10 bg-[#F7D76A]/70 sm:block sm:w-16"></span>
           <span className="h-2 w-2 rotate-45 bg-[#F7D76A]"></span>
           <h2 className="bg-gradient-to-r from-[#FFE68A] via-[#F6C547] to-[#C99818] bg-clip-text font-[Arsenal] text-[34px] font-bold uppercase tracking-wide text-transparent sm:text-[46px] lg:text-[52px]">
             Why Dubai?
           </h2>
           <span className="h-2 w-2 rotate-45 bg-[#F7D76A]"></span>
-          <span className="h-px w-10 bg-[#F7D76A]/70 sm:w-16"></span>
+          <span className="hidden h-px w-10 bg-[#F7D76A]/70 sm:block sm:w-16"></span>
         </div>
         <div className="mx-auto mt-3 h-[3px] w-24 rounded-full bg-gradient-to-r from-transparent via-[#F7D76A] to-transparent"></div>
 

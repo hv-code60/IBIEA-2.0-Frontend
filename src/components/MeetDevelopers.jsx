@@ -32,7 +32,7 @@ const DEVELOPERS = [
 
 // Faint gold skyline at the section's bottom edge
 const Skyline = ({ className }) => (
-  <svg viewBox="0 0 600 120" className={className} fill="none" stroke="#F7D76A" strokeWidth="1.5" aria-hidden>
+  <svg viewBox="0 0 600 120" preserveAspectRatio="none" className={className} fill="none" stroke="#F7D76A" strokeWidth="1.5" aria-hidden>
     <path d="M0 120 V80 h10 v40 M18 95 h10 v25 M36 100 h14 v20 M60 70 h10 v50 M82 90 h12 v30 M110 55 h8 v65 M130 85 h14 v35 M160 40 V20 l4 -12 l4 12 V40 h7 v80 M196 75 h12 v45 M224 60 h10 v60 M250 95 h14 v25 M282 70 h12 v50 M312 85 h12 v35 M340 50 h9 v70 M368 90 h14 v30 M400 65 h10 v55 M428 95 h14 v25 M460 55 h8 v65 M486 85 h12 v35 M516 70 h12 v50 M548 92 h10 v28 M574 78 h10 v42" />
   </svg>
 );
@@ -128,7 +128,7 @@ const MeetDevelopers = () => {
       </div>
 
       {/* bottom skyline */}
-      <Skyline className="pointer-events-none mx-auto mt-6 h-14 w-full max-w-[700px] opacity-[0.2]" />
+      <Skyline className="pointer-events-none mt-6 h-14 w-full opacity-[0.2]" />
     </section>
   );
 };

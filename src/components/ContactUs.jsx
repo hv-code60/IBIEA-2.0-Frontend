@@ -40,7 +40,7 @@ const INFO = [
 
 // Faint gold skyline used at the section's bottom edge
 const Skyline = ({ className }) => (
-  <svg viewBox="0 0 600 90" className={className} fill="none" stroke="#F7D76A" strokeWidth="1.2" aria-hidden>
+  <svg viewBox="0 0 600 90" preserveAspectRatio="none" className={className} fill="none" stroke="#F7D76A" strokeWidth="1.2" aria-hidden>
     <path d="M0 90 V62 h8 v28 M14 70 h8 v20 M28 74 h12 v16 M48 52 h8 v38 M66 66 h10 v24 M90 42 h6 v48 M106 64 h12 v26 M132 30 V16 l3 -9 l3 9 V30 h6 v60 M162 56 h10 v34 M186 46 h8 v44 M208 70 h12 v20 M236 52 h10 v38 M262 64 h10 v26 M286 20 l4 -12 l4 12 v70 M312 66 h12 v24 M340 48 h8 v42 M364 68 h10 v22 M388 44 h6 v46 M410 64 h12 v26 M438 54 h10 v36 M462 68 h10 v22 M488 46 h7 v44 M512 66 h12 v24 M540 56 h8 v34 M566 70 h10 v20 M588 60 h8 v30" />
   </svg>
 );
@@ -146,13 +146,13 @@ const ContactUs = () => {
           {/* RIGHT — message form */}
           <div className="rounded-2xl border border-[#F7D76A]/40 bg-white/[0.03] p-6 sm:p-8">
             <div className="flex items-center justify-center gap-3">
-              <span className="h-px w-8 bg-[#F7D76A]/60"></span>
+              <span className="hidden h-px w-8 bg-[#F7D76A]/60 sm:block"></span>
               <span className="h-1.5 w-1.5 rotate-45 bg-[#F7D76A]"></span>
               <h3 className="text-[18px] font-bold uppercase tracking-[2px] text-[#F7D76A] sm:text-[20px]">
                 Send Us a Message
               </h3>
               <span className="h-1.5 w-1.5 rotate-45 bg-[#F7D76A]"></span>
-              <span className="h-px w-8 bg-[#F7D76A]/60"></span>
+              <span className="hidden h-px w-8 bg-[#F7D76A]/60 sm:block"></span>
             </div>
 
             <form onSubmit={handleSubmit} className="mt-6 flex flex-col gap-4">
@@ -211,7 +211,7 @@ const ContactUs = () => {
       </div>
 
       {/* bottom skyline */}
-      <Skyline className="pointer-events-none relative mx-auto mt-10 h-12 w-full max-w-[700px] opacity-40" />
+      <Skyline className="pointer-events-none relative mt-10 h-12 w-full opacity-40" />
     </section>
   );
 };

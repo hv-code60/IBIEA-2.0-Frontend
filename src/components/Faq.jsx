@@ -42,7 +42,7 @@ const FAQS = [
 
 // Faint gold skyline used at the bottom of the contact card
 const Skyline = ({ className }) => (
-  <svg viewBox="0 0 400 120" className={className} fill="none" stroke="#F7D76A" strokeWidth="1.2" aria-hidden>
+  <svg viewBox="0 0 400 120" preserveAspectRatio="none" className={className} fill="none" stroke="#F7D76A" strokeWidth="1.2" aria-hidden>
     <path d="M0 120 V85 h8 v35 M14 95 h8 v25 M28 100 h12 v20 M48 70 h8 v50 M66 90 h10 v30 M90 55 h6 v65 M106 85 h12 v35 M132 40 V22 l3 -10 l3 10 V40 h6 v80 M162 75 h10 v45 M186 60 h8 v60 M208 95 h12 v25 M236 70 h10 v50 M262 85 h10 v35 M286 50 h7 v70 M310 90 h12 v30 M338 65 h8 v55 M362 92 h10 v28 M386 78 h8 v42" />
   </svg>
 );
