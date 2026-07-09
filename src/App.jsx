@@ -1,31 +1,16 @@
-import Navbar from "./components/Navbar";
-import Banner from "./components/Banner";
-import AboutEvent from "./components/AboutEvent";
-import WhyDubai from "./components/WhyDubai";
-import MeetDevelopers from "./components/MeetDevelopers";
-import Itinerary from "./components/Itinerary";
-import RegisterCta from "./components/RegisterCta";
-import Faq from "./components/Faq";
-import ContactUs from "./components/ContactUs";
-import Footer from "./components/Footer";
-// import WhyAttend from "./components/WhyAttend";
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import AboutPage from "./pages/AboutPage";
+import ContactPage from "./pages/ContactPage";
 
-const Home = () => {
+function App() {
   return (
-    <>
-      <Navbar />
-      <Banner />
-      <AboutEvent />
-      <WhyDubai />
-      <MeetDevelopers />
-      <Itinerary />
-      <RegisterCta />
-      <Faq />
-      <ContactUs />
-      <Footer />
-      {/* <WhyAttend /> */}
-    </>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/about" element={<AboutPage />} />
+      <Route path="/contact" element={<ContactPage />} />
+    </Routes>
   );
-};
+}
 
-export default Home;
+export default App;

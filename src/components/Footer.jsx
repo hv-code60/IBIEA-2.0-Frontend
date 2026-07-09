@@ -12,12 +12,12 @@ import {
 } from "react-icons/fa";
 
 const QUICK_LINKS = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Exhibitors", href: "#exhibitors" },
-  { label: "Sponsors", href: "#exhibitors" },
-  { label: "Family Tour", href: "#family-tour" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Exhibitors", href: "/#exhibitors" },
+  { label: "Sponsors", href: "/#exhibitors" },
+  { label: "Family Tour", href: "/#family-tour" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const SOCIALS = [
