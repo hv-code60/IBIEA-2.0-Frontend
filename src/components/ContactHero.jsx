@@ -10,7 +10,7 @@ const ContactHero = () => {
       {/* background skyline */}
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/dubaicontact.png')" }}
+        style={{ backgroundImage: "url('/5.png')" }}
       ></div>
       {/* dark gradient only across the LEFT half (behind the text); right half shows the skyline */}
       <div

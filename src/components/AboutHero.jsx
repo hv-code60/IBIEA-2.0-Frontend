@@ -22,7 +22,7 @@ const AboutHero = () => {
       {/* background image */}
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/about.png')" }}
+        style={{ backgroundImage: "url('/1.png')" }}
       ></div>
 
       {/* dark gradient: solid on the left (text) fading to reveal the image on the right */}
